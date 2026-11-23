@@ -1,0 +1,84 @@
+{
+  "updated": "November 21, 2026",
+  "terms": {
+    "title": "MyLeNou Terms of Use",
+    "sections": [
+      {
+        "h": "Who we are",
+        "p": [
+          "MyLeNou is an app made by LeNou Technologies LLC, Edmond, Oklahoma (\"LeNou\", \"we\"). It lets you book, check in and see your rewards at salons that use LeNouPOS.",
+          "LeNou provides the software only. Each salon provides its own services, sets its own prices, policies and offers, and is responsible for them. When you book or visit, the salon's own Terms & Policy apply; you can read them in the app at any time."
+        ]
+      },
+      {
+        "h": "Your account",
+        "p": [
+          "You sign in with your mobile number and a code we text you. Keep your phone secure: anyone who can open your app can see your bookings, points and balance.",
+          "You must be at least 13 years old to use MyLeNou. You may delete your account at any time in Profile › Delete Account."
+        ]
+      },
+      {
+        "h": "Bookings, points and balances",
+        "p": [
+          "Bookings are confirmed by the salon's system right away. You can change or cancel in the app up to 2 hours before your visit; after that, please call the salon.",
+          "Points, account balances, gift cards and memberships belong to your account at each salon and follow that salon's rules. MyLeNou never takes card numbers. Membership fees are charged by the salon outside the app."
+        ]
+      },
+      {
+        "h": "Fair use",
+        "p": [
+          "Do not misuse the app: no false bookings, no trying to reach other people's data, no copying or reverse engineering the app."
+        ]
+      },
+      {
+        "h": "No warranty; limits",
+        "p": [
+          "We work hard to keep MyLeNou available and correct, but it is provided \"as is\". To the extent the law allows, LeNou is not liable for indirect losses, and our total liability is limited to US$50. Nothing here limits rights you have by law."
+        ]
+      },
+      {
+        "h": "Changes and contact",
+        "p": [
+          "We may update these terms; the date above shows the latest version. Questions: contact@lenouai.com."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "MyLeNou Privacy Policy",
+    "sections": [
+      {
+        "h": "What we keep",
+        "p": [
+          "Your mobile number (to sign you in), your name, birthday (month and day only) and how you heard about a salon, the salons you add, your bookings and visits, points, balance, gift cards and memberships, the feedback you send, and your app settings (language, notifications, photos).",
+          "We do not ask for or keep health information. We never take or store card numbers."
+        ]
+      },
+      {
+        "h": "Who sees it",
+        "p": [
+          "Each salon sees what you share with that salon: your name, bookings, visits and feedback there. Technicians never see your phone number. Salons do not see your data at other salons.",
+          "Our service providers run the app for us: Supabase (database, in the United States), Twilio (sign-in codes), Expo (app updates and notifications) and Sentry (error reports, without names or phone numbers). We do not sell your data or share it for advertising."
+        ]
+      },
+      {
+        "h": "Messages",
+        "p": [
+          "App notifications: visit reminders and updates (you can turn them off in Profile), and offers only if you turn \"Offers from my salons\" on. Text messages about your visits only if you tick that box; reply STOP to stop."
+        ]
+      },
+      {
+        "h": "Your choices",
+        "p": [
+          "You can change your settings at any time in Profile. Delete Account removes your MyLeNou account and app settings. Your visits and payments stay in each salon's own records, which the salon keeps for its business and tax duties; ask the salon if you want them removed."
+        ]
+      },
+      {
+        "h": "Contact",
+        "p": [
+          "LeNou Technologies LLC, Edmond, Oklahoma. contact@lenouai.com."
+        ]
+      }
+    ]
+  }
+}
